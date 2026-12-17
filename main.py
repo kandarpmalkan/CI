@@ -9,8 +9,8 @@ def home():
 
 @app.get("/health")
 def health():
-    return {"status": "unhealthy"}
+    return {"status": "healthy"}
 
 @app.get("/add/{a}/{b}")
 def addition(a: int, b: int):
-    return {"result": a + b}
+    return {"result": a + b*b}
